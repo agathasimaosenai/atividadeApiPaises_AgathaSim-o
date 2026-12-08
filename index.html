@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informações sobre Países</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Consultar Países</h1>
+
+        <form id="paisForm">
+
+            <div>
+                <label for="paisInput">Digite o país:</label>
+                <input type="text" id="paisInput" placeholder="Ex: Brasil">
+            </div>
+
+            <div>
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" readonly>
+            </div>
+
+            <div>
+                <label for="nomeOficial">Nome oficial:</label>
+                <input type="text" id="nomeOficial" readonly>
+            </div>
+
+            <div>
+                <label for="capital">Capital:</label>
+                <input type="text" id="capital" readonly>
+            </div>
+
+            <div>
+                <label for="continente">Continente:</label>
+                <input type="text" id="continente" readonly>
+            </div>
+
+            <div>
+                <label for="regiao">Região:</label>
+                <input type="text" id="regiao" readonly>
+            </div>
+
+            <div>
+                <label for="populacao">População:</label>
+                <input type="text" id="populacao" readonly>
+            </div>
+
+            <div>
+                <label for="idiomas">Idiomas:</label>
+                <input type="text" id="idiomas" readonly>
+            </div>
+
+            <div>
+                <label for="moeda">Moeda:</label>
+                <input type="text" id="moeda" readonly>
+            </div>
+
+            <div>
+                <label for="fuso">Fuso horário:</label>
+                <input type="text" id="fuso" readonly>
+            </div>
+
+            <div class="bandeira">
+                <label>Bandeira:</label>
+                <img id="bandeira" src="" alt="Bandeira do país">
+            </div>
+
+            <div id="resultado"></div>
+
+            <div id="botoes">
+
+                <button type="submit" id="btnpesquisar">
+                    Buscar
+                </button>
+
+                <button type="button" id="btnlimpar">
+                    Limpar
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
